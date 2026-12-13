@@ -49,3 +49,11 @@ fun AplicacionContent() {
         }
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+fun AplicacionContentPreview() {
+    AppDescorchaTheme {
+        AplicacionContent()
+    }
+}
