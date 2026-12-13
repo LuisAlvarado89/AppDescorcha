@@ -2,10 +2,13 @@ package org.ies.tierno.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val Vino = Color(0xFF693247)
+val Cobre = Color(0xFFB9785E)
+val Marfil = Color(0xFFFFF7F1)
+val FondoCampo = Color(0xFFFFFDFC)
+val TextoOscuro = Color(0xFF33252B)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val VinoClaro = Color(0xFFD9A6B7)
+val CobreClaro = Color(0xFFE6C2A8)
+val FondoOscuro = Color(0xFF21191D)
+val TextoClaro = Color(0xFFFFF4EC)
